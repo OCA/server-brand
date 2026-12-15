@@ -190,3 +190,8 @@ msgstr ""
 #: model:ir.module.module,summary:base.module_mail_debranding
 msgid "Remove Odoo branding in sent emails"
 msgstr ""
+
+#. module: mail_debranding
+#: model:ir.model,website_form_label:mail_debranding.model_mail_mail
+msgid "Send an E-mail"
+msgstr ""
